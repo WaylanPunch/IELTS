@@ -120,3 +120,6 @@ ecosystem, deforestation, pollutant, inequality, prejudice, urbanisation, cohort
 ## Day 16 (2026-11-20 · ielts-vocab-day-16.md)
 
 catastrophe, cohesion, compel, competence, condemn, discretion, disperse, doctrine, eligible, endure, fragile, framework, glimpse, immense, integrity, interpret, milestone, mutual, nurture, offset, perspective, prompt, provoke, radical, scrutiny, stereotype, substantial, tackle, tolerate, vital
+## Day 17 (2026-11-29 · ielts-vocab-day-17.md)
+
+abandon, abide, abrupt, absorb, abstract, accomplish, accuse, adopt, anonymous, approximate, ban, behalf, blame, bottleneck, capture, characterize, claim, clarify, collapse, combine, commit, comparable, concept, conduct, conflict, conscious, context, contract, convert, convince
