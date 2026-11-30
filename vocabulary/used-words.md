@@ -123,3 +123,7 @@ catastrophe, cohesion, compel, competence, condemn, discretion, disperse, doctri
 ## Day 17 (2026-11-29 · ielts-vocab-day-17.md)
 
 abandon, abide, abrupt, absorb, abstract, accomplish, accuse, adopt, anonymous, approximate, ban, behalf, blame, bottleneck, capture, characterize, claim, clarify, collapse, combine, commit, comparable, concept, conduct, conflict, conscious, context, contract, convert, convince
+
+## Day 18 (2026-11-30 · ielts-vocab-day-18.md)
+
+achieve, address, argue, attempt, benefit, compare, concern, consider, develop, encourage, improve, maintain, prevent, provide, reduce, climate, environment, evidence, impact, population, poverty, employment, consumer, media, technology, culture, identity, budget, income, species
