@@ -127,3 +127,7 @@ abandon, abide, abrupt, absorb, abstract, accomplish, accuse, adopt, anonymous, 
 ## Day 18 (2026-11-30 · ielts-vocab-day-18.md)
 
 achieve, address, argue, attempt, benefit, compare, concern, consider, develop, encourage, improve, maintain, prevent, provide, reduce, climate, environment, evidence, impact, population, poverty, employment, consumer, media, technology, culture, identity, budget, income, species
+
+## Day 19 (2026-12-02 · ielts-vocab-day-19.md)
+
+illustrate, indicate, reveal, account, represent, peak, dip, rebound, stabilize, overtake, halve, triple, steep, gradual, respectively, imply, refute, rebut, underscore, stem, originate, consist, mirror, parallel, precede, surpass, outnumber, equate, incidence, predominantly
